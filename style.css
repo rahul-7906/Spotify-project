@@ -1,0 +1,130 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab&family=Varela+Round&display=swap');
+
+body{
+    background-color: antiquewhite;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    font-family: "Roboto Slab", serif;
+    font-weight: 300;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 50px;
+    background-color: black;
+    color: white;
+    
+}
+
+nav ul li{
+    padding-right:20px ;
+    font-weight: 300;
+}
+
+.brand img{
+    width: 28px;
+    padding-right: 5px;
+}
+
+.brand{
+    display: flex;
+    align-items: center;
+    font-weight: 650;
+
+}
+
+.container{
+    min-height: 65vh;
+    background-color: black;
+    color: white;
+    font-family: 'Varela Round', sans-serif;
+    font-weight: 300;
+    display: flex;
+    margin: 23px auto;
+    width: 70%;
+    border-radius: 12px;
+    padding: 34px;
+    background-image: url('bg.jpg');
+    background-size: cover;
+    background-position:center ;
+    position: relative;
+}
+
+.bottom{
+    position: sticky;
+    bottom: 0px;
+    height: 125px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 4px;
+}
+
+#myProgressBar{
+    width: 80vw;
+    cursor: pointer;
+}
+
+.masterPlay, #previous, #next{
+    color: #1DB954;
+    margin-top: 10px;
+    cursor: pointer;
+    margin: 0 15px;
+    transition: 0.3s;
+}
+
+.masterPlay:hover, #previous:hover, #next:hover{
+    color: #1ed760;
+    transform: scale(1.1);
+}
+
+.songItem{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    width:40vw;
+    background-color: white;
+    color: #1DB954;
+    border-radius: 5px;
+    border: 2px solid #1DB954;
+}
+
+.songItem img{
+    height: 50px;
+    border-radius: 30px;
+    background-size: cover;
+    margin-left: 5px;
+}
+
+.songlistplay span{
+    margin-right: 20px;
+    
+}
+
+.songlistplay i{
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.songList h2{
+    margin-bottom: 60px;
+}
+
+.songInfo{
+    position: absolute;
+    left: 10vw;
+}
+
