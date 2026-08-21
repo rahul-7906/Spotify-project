@@ -41,4 +41,4 @@ Try out the live music player here:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/rahul-7906/Spotify-project.git](https://github.com/rahul-7906/Spotify-project.git)
+  git clone https://github.com/rahul-7906/Spotify-project.git
